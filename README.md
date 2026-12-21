@@ -10,12 +10,6 @@ A simple and user-friendly Weather Application that provides weather information
 - 🔍 **Easy Search:** Simple interface to find weather information.
 - 📱 **User-Friendly Interface:** Clean and easy-to-use design.
 
-## 🛠️ Technologies Used
-
-- Frontend: [Add your frontend technology]
-- Programming Language: [Add language]
-- Weather API: [Add API name, if used]
-
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
@@ -46,7 +40,6 @@ npm install
 npm start
 ```
 
-*Use the appropriate run command depending on your project setup.*
 
 ## 🎯 Project Objective
 
